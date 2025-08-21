@@ -9,7 +9,7 @@ Most fish can be smelted into their cooked variants. There are few exceptions:
 ### Ice cod
 Smelting ice cod gives you a snowball.
 
-### Jellyfish and End jellyfish
+### Jellyfish and the end jellyfish
 Smelting them gives you thick goo.
 
 # Charging the Thunderfin
