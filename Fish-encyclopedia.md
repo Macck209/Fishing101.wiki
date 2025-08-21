@@ -1,6 +1,6 @@
 (w.i.p)
 ## Short intro
-Every fish can be eaten. Some have special effects or/and crafting recipes. The list below contains info regarding every fish, but not every item (like new food or misc items).
+Every fish can be eaten. Some have special effects or/and crafting recipes. The list below contains info about new items that can be fished out (but no food or misc items).
 
 ## Learn every fish location and their special uses
 
