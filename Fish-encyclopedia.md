@@ -20,14 +20,6 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 ### Pufferfish (vanilla)
 - Swamps and jungles
 
-### Pandafish
-- Bamboo jungle
-- Special effect when eaten
-
-### Solarfish
-- Most biomes. Only around noon
-- Special effect when eaten
-
 ### Catfish
 - Most biomes
 
@@ -41,34 +33,6 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 - Uncommon
 - Special effect when eaten
 - Cannot be smelted
-
-### Jellyfish
-- Salwater biomes, beaches, warm oceans, mushroom islands, the end
-- Special effect when eaten
-
-### Divine jellyfish
-- Uncommon
-- Salwater biomes, beaches, warm oceans, mushroom islands, the end
-- Special effect when eaten
-- Cannot be smelted
-
-### Anglerfish
-- Deep dark biome
-- Special effect when eaten
-
-### Mangrove jack
-- Mangrove swamp
-
-### Yellow and red koi
-- Cherry biome
-
-### Witchfish
-- Mushroom islands
-- Special effect when eaten
-
-### Flowerfish
-- Flower forest
-- Special effect when eaten
 
 ### Carp
 - Freshwater and most inland biomes
@@ -95,6 +59,16 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 - Beach, warm oceans, saltwater, mushroom islands. Only caught at night
 - Special effect when eaten
 
+### Jellyfish
+- Salwater biomes, beaches, warm oceans, mushroom islands, the end
+- Special effect when eaten
+
+### Divine jellyfish
+- Uncommon
+- Salwater biomes, beaches, warm oceans, mushroom islands, the end
+- Special effect when eaten
+- Cannot be smelted
+
 ### Starfish
 - Beaches and warm oceans
 - Cannot be smelted
@@ -103,6 +77,32 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 - The end
 - Special effect when eaten
 - Cannot be smelted
+
+### Mangrove jack
+- Mangrove swamp
+
+### Yellow and red koi
+- Cherry biome
+
+### Anglerfish
+- Deep dark biome
+- Special effect when eaten
+
+### Pandafish
+- Bamboo jungle
+- Special effect when eaten
+
+### Solarfish
+- Most biomes. Only around noon
+- Special effect when eaten
+
+### Witchfish
+- Mushroom islands
+- Special effect when eaten
+
+### Flowerfish
+- Flower forest
+- Special effect when eaten
 
 ### Thunderfin
 - The overworld. Only during thunderstorms
