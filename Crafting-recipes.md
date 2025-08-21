@@ -19,7 +19,50 @@ To charge the Thunderfin you need to put it between two blocks of copper in a sm
 
 # Other crafting recipes
 
+### Bone meal x2
+- Fish bones
+
 ### Slimeball x2
 - Thick goo
 - Green dye
+
+### Dough (a crafting ingredient; can be eaten)
+- Egg
+- Wheat
+
+### Noodles (a crafting ingredient; can be eaten)
+- Smelt a dough
+
+### Chicken broth
+- Noodles
+- Chicken (raw)
+- Bowl
+
+### Purple pasta
+- Noodles
+- Cooked porkchop
+- Chorus fruit
+- Bowl
+
+### Cooked tentacle (a crafting ingredient; can be eaten)
+- Smelt a tentacle
+
+### Spaghetti frutti di mare
+- Noodles
+- Cooked tentacle
+- Smoked shrimp (luminous or ordinary)
+- Bowl
+
+### Starfish shashlik
+- Starfish
+- Stick
+
+### End starfish shashlik
+- End starfish
+- Stick
+
+### Sushi
+- Rice
+- Kelp
+- Salmon
 
