@@ -60,7 +60,11 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 - Special effect when eaten
 
 ### Jellyfish
-- Salwater biomes, beaches, warm oceans, mushroom islands, the end
+- Salwater biomes, beaches, warm oceans, mushroom islands
+- Special effect when eaten
+
+### End jellyfish
+- The end
 - Special effect when eaten
 
 ### Divine jellyfish
