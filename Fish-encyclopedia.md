@@ -1,8 +1,8 @@
 (w.i.p)
-## Short intro
+## Intro
 Every fish can be eaten. Some have special effects or/and crafting recipes. The list below contains info about new items that can be fished out (but no food or misc items).
 
-## Learn every fish location and their special uses
+## Fish locations and their special uses
 
 ### Cod (vanilla)
 - Saltwater biomes (warm and neutral) and mushroom islands
