@@ -1,7 +1,5 @@
-# Special smelting items
-Most fish can be smelted into their cooked variant. Here are the few exceptions.
-
-### Fish that can't be smelted
+# Special items
+Most fish can be smelted into their cooked variants. There are few exceptions:
 - Starfish
 - End starfish
 - Divine catfish
