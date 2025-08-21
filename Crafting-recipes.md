@@ -10,7 +10,7 @@ Most fish can be smelted into their cooked variants. There are few exceptions:
 Smelting ice cod gives you a snowball.
 
 ### Jellyfish and End jellyfish
-Smelting them gives you [thick goo]()
+Smelting them gives you thick goo.
 
 # Charging the Thunderfin
 To charge the Thunderfin you need to put it between two blocks of copper in a smithing table.
