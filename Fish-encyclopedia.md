@@ -107,3 +107,7 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 ### Thunderfin
 - The overworld. Only during thunderstorms
 - Cannot be eaten or smelted. Can be [charged]()
+
+### Crab claw
+- Beaches and warm oceans
+- Cannot be aeaten or smelted
