@@ -1,15 +1,15 @@
 # Special items
 Most fish can be smelted into their cooked variants. There are few exceptions:
-- Starfish
-- End starfish
+- Ice cod
+- Starfish, end starfish
 - Divine catfish
-- Divine jellyfish
+- Every jellyfish type
 - Thunderfin
 
 ### Ice cod
 Smelting ice cod gives you a snowball.
 
-### Jellyfish and the end jellyfish
+### Jellyfish, end jellyfish and divine jellyfish
 Smelting them gives you thick goo.
 
 # Charging the Thunderfin
