@@ -108,6 +108,10 @@ Every fish can be eaten. Some have special effects or/and crafting recipes. The 
 - Flower forest
 - Special effect when eaten
 
+### Eel
+- Pale garden and deep dark
+- Poisonus when eaten raw
+
 ### Thunderfin
 - The overworld. Only during thunderstorms
 - Cannot be eaten or smelted. Can be [charged]()
