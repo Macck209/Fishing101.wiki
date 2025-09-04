@@ -64,3 +64,14 @@ To charge the Thunderfin you need to put it between two blocks of copper in a sm
 - Kelp
 - Salmon
 
+### Crab Wrench
+- Crab Claw
+- Stick or Bamboo
+- Resin Clump
+
+### Jelly Boots
+- 2x Slime Ball
+- 2x Any type of Jellyfish
+
+### New armor trims:
+- Use Divine Jellyfish/Catfish as trim templates
